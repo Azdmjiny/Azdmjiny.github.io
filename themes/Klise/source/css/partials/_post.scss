@@ -141,6 +141,39 @@ pre .xml .cdata {
   color: #999;
 }
 
+// Callout (Luogu-style ::::info[title] blocks, see scripts/callout.js)
+.post .callout {
+  margin: 1.5em 0;
+  border: 1px solid rgba(200, 169, 126, 0.35);
+  border-left: 4px solid #c8a97e;
+  border-radius: 4px;
+  background-color: rgba(250, 244, 232, 0.75);
+}
+.post .callout > summary {
+  padding: 0.6em 1em;
+  font-weight: $bold-weight;
+  color: #8a6d3b;
+  cursor: pointer;
+  list-style-position: inside;
+}
+.post .callout[open] > summary {
+  border-bottom: 1px solid rgba(200, 169, 126, 0.3);
+}
+.post .callout > :not(summary) {
+  margin-left: 1em;
+  margin-right: 1em;
+}
+.post .callout > ul,
+.post .callout > ol {
+  margin-left: 2.2em;
+}
+.post .callout > summary + * {
+  margin-top: 0.8em;
+}
+.post .callout > :last-child:not(summary) {
+  margin-bottom: 0.8em;
+}
+
 
 .post .highlight:before {
   color: #6b7f94;

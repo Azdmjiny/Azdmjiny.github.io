@@ -41,6 +41,20 @@ body[data-theme="dark"] {
     h3 {
       border-color: $dark-light;
     }
+
+    .callout {
+      border-color: rgba(200, 169, 126, 0.25);
+      border-left-color: #a88b5f;
+      background-color: rgba(60, 50, 36, 0.55);
+
+      > summary {
+        color: #d9bf94;
+      }
+
+      &[open] > summary {
+        border-bottom-color: rgba(200, 169, 126, 0.2);
+      }
+    }
     h1,
     h2,
     h3,
