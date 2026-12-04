@@ -1,7 +1,7 @@
 
 <% if (page.posts.length > 0) { %>
     <h3 class="posts-item-note" aria-label="Recent Posts">Recent Posts</h3>
-    <% page.posts.sort('date', -1).limit(10).each(post => { %>
+    <% page.posts.sort('date', -1).each(post => { %>
       <article class="post-item">
         <span class="post-item-date" datetime="<%=post.date.toJSON()%>"><%- date(post.date, 'YYYY/MM/DD') %></span>
         <h4 class="post-item-title">
