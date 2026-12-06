@@ -6,7 +6,8 @@
   let elem = document.querySelectorAll('figure.highlight')
   elem.forEach(function(item){
     let langName = item.getAttribute('class').split(' ')[1]
-    if (langName === 'plain' || langName === undefined) langName = 'Code'
+    // Code blocks without a language (Hexo emits `plaintext`) get no label.
+    if (langName === undefined || langName === 'plain' || langName === 'plaintext') return
     item.setAttribute('data-lang',langName);
   })
 
