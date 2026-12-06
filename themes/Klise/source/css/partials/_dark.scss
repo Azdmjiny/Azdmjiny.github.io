@@ -38,8 +38,19 @@ body[data-theme="dark"] {
       }
     }
 
+    h1,
+    h2 {
+      color: $dark-heading-color;
+    }
+
     h3 {
-      border-color: $dark-light;
+      color: $dark-heading-color-sub;
+      border-color: rgba(143, 180, 224, 0.18);
+    }
+
+    h4 {
+      color: $dark-heading-color-minor;
+      border-left-color: rgba(143, 180, 224, 0.4);
     }
 
     .callout {

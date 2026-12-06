@@ -332,7 +332,7 @@ h1,
   h4,
   h5,
   h6 {
-    color: $black;
+    color: $heading-color;
     font-weight: $bold-weight;
     margin-top: $spacing-full;
     margin-bottom: 0;
@@ -374,8 +374,8 @@ h1,
     margin-top: $spacing-full * 1.25;
     padding-bottom: 6px;
     line-height: 1.4;
-    color: $dark-gray;
-    border-bottom: 1px solid $light;
+    color: $heading-color-sub;
+    border-bottom: 1px solid rgba(46, 94, 140, 0.18);
   }
 
   // Sits below h3 (1.08, underlined): smaller, no rule, accent bar on the left.
@@ -384,9 +384,9 @@ h1,
     margin-top: $spacing-full;
     padding-left: 0.6em;
     line-height: 1.4;
-    color: $dark-gray;
+    color: $heading-color-minor;
     font-weight: 600;
-    border-left: 3px solid rgba(107, 127, 148, 0.45);
+    border-left: 3px solid rgba(74, 111, 148, 0.5);
   }
 
   h5 {

@@ -23,6 +23,11 @@ $smoke: #d2c7c7;
 $gray: #6b7886;
 $white: #fff;
 
+// Post headings: one deep-blue family, lighter as the level goes down
+$heading-color: #1f3a5f;
+$heading-color-sub: #2e5e8c;
+$heading-color-minor: #4a6f94;
+
 // Dark Colors
 $dark-text-base-color: #c7bebe;
 $dark-text-link-blue: #ff5277;
@@ -33,6 +38,9 @@ $dark-white: #eaeaea;
 $dark-light: #1b1d25;
 $dark-smoke: #4a4d56;
 $dark-gray: #767f87;
+$dark-heading-color: #a9c6ea;
+$dark-heading-color-sub: #8fb4e0;
+$dark-heading-color-minor: #8aa5c4;
 
 // Width of the content area
 $wide-size: 890px;
