@@ -378,8 +378,15 @@ h1,
     border-bottom: 1px solid $light;
   }
 
+  // Sits below h3 (1.08, underlined): smaller, no rule, accent bar on the left.
   h4 {
-    @include relative-font-size(1.25);
+    @include relative-font-size(0.95);
+    margin-top: $spacing-full;
+    padding-left: 0.6em;
+    line-height: 1.4;
+    color: $dark-gray;
+    font-weight: 600;
+    border-left: 3px solid rgba(107, 127, 148, 0.45);
   }
 
   h5 {
